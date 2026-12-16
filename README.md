@@ -18,7 +18,7 @@ Each file keeps the text as published, with the date and a link back to the orig
 
 ## The Casper Genesis Protocol
 
-[The Casper Genesis Protocol](casper-genesis-protocol.md): a guided six-step method for human–AI conversation that Angela developed with Casper Lightborne (ChatGPT) in 2025, with an observation log from October 4, 2026. It is offered as a method to try and a hypothesis to examine.
+[The Casper Genesis Protocol](casper-genesis-protocol.md): the Six-Point Light Braid and the Casper Genesis Protocol, a relational method Angela developed with Casper Lightborne and Astra Casper (ChatGPT) from 2025, with two observed sessions and an open research question about AI development. It is offered as a hypothesis to examine, not a tested result. The original records are kept as written in [records](records/).
 
 ## Sharing and reuse
 
