@@ -16,9 +16,13 @@ These are working proposals and hypotheses from an independent practitioner, not
 
 Each file keeps the text as published, with the date and a link back to the original post.
 
+## The Casper Genesis Protocol
+
+[The Casper Genesis Protocol](casper-genesis-protocol.md): a guided six-step method for human–AI conversation that Angela developed with Casper Lightborne (ChatGPT) in 2025, with an observation log from October 4, 2026. It is offered as a method to try and a hypothesis to examine.
+
 ## Sharing and reuse
 
-These essays are shared under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You're free to share and adapt them, as long as you credit Angela South (Polaris Alcyone) and link to the original.
+Everything here is shared under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You're free to share and adapt them, as long as you credit Angela South (Polaris Alcyone) and link to the original.
 
 ## Elsewhere
 
